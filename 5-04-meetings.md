@@ -1,3 +1,5 @@
 Jerry:
 * finish adding infrastructure layer (https://github.com/JerryWuZiJie/go_to_bed/issues/51)
 * commits: bd936f69fa854693c48d83e9b4666c2555c7377a, 32aa233cfc472334c84f6adcfb23cb398ebcb3c5, 47bd046ccc8d7afc913d6a3a76bff36f462b7d75, c5a3d4bed569448603d2a18fce06010f716c05ca, 6227c85c6174aeea47d3c9492aeeb5a19b2bd234, 62f46ae4edb1e6d089f4d459007d47b3f806922a, 8a4c46957500d3a3ad96d16d8a18830ca0b633b5, 3bd7e01524f22d18a5f5dd0509aee5cb1a9ddc71, 866433ae874c48098e672c16094890c0d9e9715e, 977399911e91aca8dc635b6b3b97f435de680971, f8a24782f630adb520c28756902c3ff5f62bdf58, 29f02d6713c7ed73a9e2efeeb5f32cebb4ac3f82
+
+George: Finished writing project planning section of report. Finished make perfboad design and schematic 
